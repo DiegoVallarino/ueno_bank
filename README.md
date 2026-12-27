@@ -2,7 +2,7 @@
 
 An interactive network map of the collapse of ueno bank (Paraguay, November 2026), read through the Sandpile Economics framework. It maps 220 actors and 479 links, and lets you run sandpile, threshold-contagion and DebtRank simulations in the browser.
 
-**Open the map:** https://YOUR-USERNAME.github.io/ueno-contagion-map/
+**Open the map:** https://diegovallarino.github.io/ueno_bank/
 
 *Data cutoff: 27 December 2026.*
 
